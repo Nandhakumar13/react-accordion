@@ -1,0 +1,22 @@
+.accordion-container{
+  width: 580px;
+}
+.accordian-box{
+  border: 1px solid #efefef;
+}
+.accordian-title{
+  padding: 10px;
+  background-color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.accordian-title span{
+  cursor: pointer;
+}
+.accordian-content{
+  padding: 10px;
+}
+.hide{
+  opacity: 0;
+}
